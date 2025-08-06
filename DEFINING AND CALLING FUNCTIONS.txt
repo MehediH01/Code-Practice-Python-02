@@ -1,0 +1,7 @@
+# Functions
+# Defining and calling functions:
+
+def greet(name):
+    return "Hello, " + name + "!"
+
+print(greet("Alice"))

@@ -1,0 +1,11 @@
+# Dictionaries
+# Using dictionaries:
+
+person = {
+    "name": "Bob",
+    "age": 30,
+    "city": "New York"
+}
+
+print(person["name"])
+print(person.get("age"))
